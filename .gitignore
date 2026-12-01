@@ -1,0 +1,12 @@
+.terraform/
+*.tfstate*
+*.tfplan
+*.tfvars
+*.tfvars.json
+.env
+.env.*
+*.pem
+credentials
+lambda-deployment.zip
+__pycache__/
+crash.log
